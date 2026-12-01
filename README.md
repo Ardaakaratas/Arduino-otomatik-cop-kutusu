@@ -46,5 +46,3 @@ Arduino Uno, HC-SR04 ultrasonik mesafe sensörü ve SG90 mikro servo motor kulla
 ## Demo Video
 https://github.com/user-attachments/assets/ce0df49c-460e-43d4-b515-4193699a047d
 
-## Demo Video
-https://github.com/user-attachments/assets/ce0df49c-460e-43d4-b515-4193699a047d
