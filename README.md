@@ -9,9 +9,21 @@ Arduino Uno, HC-SR04 ultrasonik mesafe sensörü ve SG90 mikro servo motor kulla
 - Jumper kablolar ve mekanik kapak bağlantısı
 - USB kablo (5V besleme ve programlama)
 
+# Arduino Otomatik Çöp Kutusu
+
+Arduino Uno, HC-SR04 ultrasonik mesafe sensörü ve SG90 mikro servo motor kullanılarak geliştirilmiş temassız otomatik çöp kutusu prototipi.
+
+## Kullanılan Malzemeler
+- Arduino Uno
+- HC-SR04 Ultrasonik Mesafe Sensörü
+- SG90 Mikro Servo Motor
+- Jumper kablolar ve mekanik kapak bağlantısı
+- USB kablo (5V besleme ve programlama)
+
 ## Pin Bağlantıları
 
 | Bileşen | Bileşen Pini | Arduino Uno Pini |
+| :--- | :--- | :--- |
 | **HC-SR04 Ultrasonik Sensör** | VCC | 5V |
 | **HC-SR04 Ultrasonik Sensör** | GND | GND |
 | **HC-SR04 Ultrasonik Sensör** | Trig | Dijital Pin 9 |
@@ -30,6 +42,9 @@ Arduino Uno, HC-SR04 ultrasonik mesafe sensörü ve SG90 mikro servo motor kulla
 ## Kurulum
 - Kod **Arduino IDE** üzerinden doğrudan **Arduino Uno** kartına yüklenebilir.
 - Yalnızca Arduino IDE ile yerleşik gelen `Servo.h` kütüphanesini kullanır, harici kütüphane kurulumu gerektirmez.
+
+## Demo Video
+https://github.com/user-attachments/assets/ce0df49c-460e-43d4-b515-4193699a047d
 
 ## Demo Video
 https://github.com/user-attachments/assets/ce0df49c-460e-43d4-b515-4193699a047d
